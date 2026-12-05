@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: llm-integration
+
+  ai:
+    openai:
+      base-url: https://openrouter.ai/api/v1
+      api-key: ${API_KEY:default-value}
+      chat:
+        options:
+          model: openai/gpt-4o
+          max-tokens: 100
